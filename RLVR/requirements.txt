@@ -1,0 +1,38 @@
+# RLVR Manufacturing Task Orchestrator — Python Dependencies
+# ============================================================
+# Install with:  pip install -r requirements.txt
+#
+# GPU (recommended): CUDA 12.1+ with a GPU that has >=16GB VRAM
+# CPU-only: remove bitsandbytes; set use_4bit=False in rlvr_train.py
+
+# Core ML
+torch>=2.2.0
+transformers>=4.45.0
+datasets>=2.20.0
+accelerate>=0.30.0
+
+# PEFT / LoRA
+peft>=0.11.0
+
+# TRL — GRPO trainer (needs trl>=0.9.0 for GRPOTrainer)
+trl>=0.9.0
+
+# 4-bit quantization (GPU only — remove if CPU-only)
+bitsandbytes>=0.43.0
+
+# Optional: faster attention (GPU only, requires CUDA toolkit)
+# flash-attn>=2.5.0  # uncomment if you have a compatible GPU
+
+# Utilities
+numpy>=1.24.0
+pandas>=2.0.0
+tqdm>=4.66.0
+scipy>=1.11.0
+
+# Logging / experiment tracking (optional)
+tensorboard>=2.14.0
+# wandb>=0.16.0  # uncomment to use Weights & Biases instead
+
+# Tokenizer speed
+tokenizers>=0.19.0
+sentencepiece>=0.1.99
